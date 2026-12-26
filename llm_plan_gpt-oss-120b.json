@@ -1,0 +1,91 @@
+{
+ "steps": [
+  {
+   "op": "replace_missing_tokens",
+   "columns": [
+    "age"
+   ],
+   "tokens": [
+    "N/A",
+    "null",
+    "unknown",
+    "-"
+   ]
+  },
+  {
+   "op": "strip_whitespace",
+   "columns": [
+    "name"
+   ]
+  },
+  {
+   "op": "standardize_case",
+   "column": "name",
+   "mode": "title"
+  },
+  {
+   "op": "strip_whitespace",
+   "columns": [
+    "email"
+   ]
+  },
+  {
+   "op": "standardize_case",
+   "column": "email",
+   "mode": "lower"
+  },
+  {
+   "op": "null_invalid",
+   "column": "email",
+   "kind": "email"
+  },
+  {
+   "op": "parse_dates",
+   "column": "signup_date",
+   "dayfirst": false
+  },
+  {
+   "op": "to_numeric",
+   "column": "age"
+  },
+  {
+   "op": "null_out_of_range",
+   "column": "age",
+   "min": 0,
+   "max": 120
+  },
+  {
+   "op": "to_numeric",
+   "column": "amount"
+  },
+  {
+   "op": "map_values",
+   "column": "country",
+   "mapping": {
+    "united states": "United States",
+    "usa": "United States",
+    "us": "United States",
+    "u.s.": "United States",
+    "united kingdom": "United Kingdom",
+    "uk": "United Kingdom",
+    "u.k.": "United Kingdom",
+    "great britain": "United Kingdom",
+    "canada": "Canada",
+    "ca": "Canada",
+    "pakistan": "Pakistan",
+    "pk": "Pakistan",
+    "india": "India",
+    "in": "India",
+    "germany": "Germany",
+    "de": "Germany",
+    "deutschland": "Germany"
+   }
+  },
+  {
+   "op": "drop_duplicates",
+   "subset": [
+    "customer_id"
+   ]
+  }
+ ]
+}

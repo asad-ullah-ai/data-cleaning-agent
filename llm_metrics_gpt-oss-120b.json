@@ -1,0 +1,48 @@
+{
+ "bad_cells": 413,
+ "fixed": 403,
+ "by_type": {
+  "name_format": [
+   30,
+   30
+  ],
+  "invalid_email": [
+   15,
+   15
+  ],
+  "email_format": [
+   10,
+   10
+  ],
+  "date_format": [
+   150,
+   150
+  ],
+  "country_variant": [
+   80,
+   80
+  ],
+  "age_outlier": [
+   8,
+   8
+  ],
+  "missing_token": [
+   10,
+   10
+  ],
+  "amount_text": [
+   100,
+   100
+  ],
+  "negative_amount": [
+   0,
+   10
+  ]
+ },
+ "good_cells": 2587,
+ "damaged": 0,
+ "dup_rows_injected": 30,
+ "dup_removed": 30,
+ "rows_expected": 500,
+ "rows_missing": 0
+}
