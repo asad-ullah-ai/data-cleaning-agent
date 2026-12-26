@@ -75,7 +75,7 @@ Never put an API key in the code or in chat. Use an environment variable, Colab'
 - `make_data.py`: clean data, corruption, error ledger
 - `eval.py`: scoring and command line
 - `app.py`: Streamlit app with a human approval step
-- `test_cleaner.py`: tests for the executor, validation, retry, scoring and the app's key paths
+- `test_cleaner.py`: tests for the executor, plan validation, retry, scoring and the profile
 - `colab_run_with_outputs.ipynb`: the Colab run that produced the LLM numbers above
 - `llm_plan_gpt-oss-120b.json`, `llm_metrics_gpt-oss-120b.json`: the saved LLM plan and its scores
 
